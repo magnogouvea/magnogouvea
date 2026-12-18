@@ -9,7 +9,7 @@
 ```JavaScript
 const aboutMe = {
   name: "Magno Gouvêa",
-  age: 25,
+  age: 29,
   location: "Salvador, Bahia - Brazil",
   stack: "Full-Stack Developer",
   mainSkills: ["JavaScript", "TypeScript", "Java", "React.js", "Node.js", "Spring"],
